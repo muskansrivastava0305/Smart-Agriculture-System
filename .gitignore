@@ -20,3 +20,6 @@ __pycache__/
 # Downloaded datasets
 datasets/
 PlantVillage/
+
+venv/
+crop_yield_model.pkl
