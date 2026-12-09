@@ -22,4 +22,4 @@ datasets/
 PlantVillage/
 
 venv/
-crop_yield_model.pkl
+crop_yield_model.pklkaggle.json
